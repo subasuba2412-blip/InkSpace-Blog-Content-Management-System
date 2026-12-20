@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | InkSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">InkSpace<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="create-blog.html">Create Blog</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <section class="dashboard">
+        <div class="dashboard-header">
+            <h1>Welcome to InkSpace!</h1>
+            <p>Manage your blogs and share your ideas with the world.</p>
+        </div>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3>Total Blogs</h3>
+                <h2 id="totalBlogs">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Published Blogs</h3>
+                <h2 id="publishedBlogs">0</h2>
+            </div>
+        </div>
+
+        <div class="blogs-section">
+            <div class="section-header">
+                <h2>My Blogs</h2>
+                <a href="create-blog.html" class="btn-primary">+ Create New Blog</a>
+            </div>
+
+            <div id="blogsContainer">
+                <p>Loading your blogs...</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

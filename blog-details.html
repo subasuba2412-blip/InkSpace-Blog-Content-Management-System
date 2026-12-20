@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Details | InkSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">InkSpace<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="blog-details-section">
+        <a href="dashboard.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Dashboard
+        </a>
+
+        <article class="blog-details-container">
+            <p id="blogCategory" class="blog-category">Category</p>
+
+            <h1 id="blogTitle">Loading blog...</h1>
+
+            <div class="blog-meta">
+                <span id="blogAuthor"></span>
+                <span id="blogDate"></span>
+            </div>
+
+            <p id="blogExcerpt" class="blog-excerpt"></p>
+
+            <div id="blogContent" class="blog-content"></div>
+
+            <div id="blogTags" class="blog-tags"></div>
+        </article>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="js/blog-details.js"></script>
+</body>
+</html>

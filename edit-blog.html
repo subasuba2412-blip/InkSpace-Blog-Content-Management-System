@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Blog | InkSpace</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">InkSpace<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <section class="create-blog-section">
+
+        <div class="create-blog-container">
+
+            <h1><i class="fas fa-edit"></i> Edit Your Blog</h1>
+
+            <p>Update your blog content and save your changes.</p>
+
+            <form id="editBlogForm">
+
+                <label for="title">Blog Title</label>
+                <input type="text" id="title" required>
+
+                <label for="excerpt">Blog Excerpt</label>
+                <textarea id="excerpt" rows="3"></textarea>
+
+                <label for="category">Category</label>
+                <select id="category" required>
+                    <option value="Technology">Technology</option>
+                    <option value="Education">Education</option>
+                    <option value="Career">Career</option>
+                    <option value="Lifestyle">Lifestyle</option>
+                    <option value="General">General</option>
+                </select>
+
+                <label for="content">Blog Content</label>
+                <textarea id="content" rows="12" required></textarea>
+
+                <label for="tags">Tags</label>
+                <input
+                    type="text"
+                    id="tags"
+                    placeholder="Example: Technology, Web Development"
+                >
+
+                <div class="blog-form-buttons">
+                    <button type="submit" id="updateBtn">
+                        <i class="fas fa-save"></i> Update Blog
+                    </button>
+
+                    <button type="button" id="cancelBtn">
+                        Cancel
+                    </button>
+                </div>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="js/edit-blog.js"></script>
+
+</body>
+</html>
