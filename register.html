@@ -95,6 +95,27 @@
                     </button>
 
                 </div>
+                
+                <label>Security Question</label>
+
+                    <select id="securityQuestion" required>
+                        <option value="">Select a security question</option>
+                        <option value="What is your favourite colour?">What is your favourite colour?</option>
+                        <option value="What is your favourite food?">What is your favourite food?</option>
+                        <option value="What is your childhood nickname?">What is your childhood nickname?</option>
+                        <option value="What is the name of your favourite teacher?">What is the name of your favourite teacher?</option>
+                    </select>
+
+                <label>Security Answer</label>
+
+                <input
+                type="text"
+                id="securityAnswer"
+                placeholder="Enter your answer"
+                required
+                minlength="2"
+                autocomplete="off"
+                >
 
                 <button type="submit" class="auth-submit">
                     Create Account
