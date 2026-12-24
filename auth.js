@@ -13,30 +13,24 @@ function togglePassword(inputId, button) {
         return;
     }
 
-    const icon = button.querySelector("i");
+    const icon = button ? button.querySelector("i") : null;
 
-    if (input.type === "password") {
-        input.type = "text";
+    const isVisible = input.type === "password";
+    input.type = isVisible ? "text" : "password";
 
-        if (icon) {
-            icon.classList.remove("fa-eye");
-            icon.classList.add("fa-eye-slash");
-        }
+    if (icon) {
+        icon.className = isVisible
+            ? "fa-solid fa-eye-slash"
+            : "fa-solid fa-eye";
+    }
 
-        button.setAttribute("aria-label", "Hide password");
-
-    } else {
-        input.type = "password";
-
-        if (icon) {
-            icon.classList.remove("fa-eye-slash");
-            icon.classList.add("fa-eye");
-        }
-
-        button.setAttribute("aria-label", "Show password");
+    if (button) {
+        button.setAttribute(
+            "aria-label",
+            isVisible ? "Hide password" : "Show password"
+        );
     }
 }
-
 // Registration
 const registerForm = document.getElementById("registerForm");
 
